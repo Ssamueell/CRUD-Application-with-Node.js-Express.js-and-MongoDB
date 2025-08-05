@@ -1,11 +1,21 @@
-const { text } = require('express');
 const mongoose = require('mongoose');
 
-const userSchema = new Schema({
-    type: String,
-    userName : {type: String, required: true},
-    password: {type: String, minlength: 8},
-    email: {type: String, unique: true},
+const userSchema = new mongoose.Schema({
+    userName: {
+        type: String,
+        required: true,
+    },
+
+    email: {
+        type: String,
+        required: true,
+        unique: true,
+    },
+    password: {
+        type: String,
+        required: true,
+        minlength: 7,
+    },
 });
 
 const customer =  mongoose.model('Customer', userSchema);

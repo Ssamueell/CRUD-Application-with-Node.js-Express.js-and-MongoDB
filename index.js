@@ -1,5 +1,7 @@
-const dotenv = require("dotenv");
+const express = require('./modules/express');
 const connectToDatabase = require("./src/database/connect");
-dotenv.config();
+const dotenv = require("dotenv");
 
+dotenv.config();
 connectToDatabase();
+
