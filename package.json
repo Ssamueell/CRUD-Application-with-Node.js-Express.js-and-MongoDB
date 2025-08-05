@@ -1,0 +1,16 @@
+{
+  "name": "express-crud",
+  "version": "1.0.0",
+  "description": "A simple crud created with node.js, express and mongodb]",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Samuel Werlang",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.0"
+  }
+}
